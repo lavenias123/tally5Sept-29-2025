@@ -1,0 +1,9 @@
+com/stewartlavenia/tally3/Tally3Dao.class
+com/stewartlavenia/tally3/Tally3Controller.class
+com/stewartlavenia/tally3/entity/UserGoals.class
+com/stewartlavenia/tally3/ThymeLeafConfig.class
+com/stewartlavenia/tally3/ServletInitializer.class
+com/stewartlavenia/tally3/entity/Users.class
+META-INF/spring-configuration-metadata.json
+com/stewartlavenia/tally3/Tally3Application.class
+com/stewartlavenia/tally3/DataSourceConfig.class

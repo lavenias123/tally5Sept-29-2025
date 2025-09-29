@@ -1,0 +1,162 @@
+<!DOCTYPE>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml"
+		xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  <title></title>
+  <link rel="stylesheet" href="_.css" type="text/css" media="screen">
+  <script src=""></script>
+ 
+	
+</head>
+<body>
+  
+  <h1>Welcome to your Calorie Calculator</h1>
+  <form action="#" th:action="@{/gfn}" th:object="${users}" method="get">
+	  <h2 id="firstNameGoesHere" name="firstNameGoesHere" th:field = "*{firstName}">Hello</h2>
+	  <table>
+	  	<caption align="bottom">Input your daily meals calorie goal is: ${} Carbohydrates portions per meal is: ${} </caption>
+	
+	  	<colgroup>
+	  		<col class="Date" />
+	  		<col class="MealType" />
+	  		<col class="Food Category" />
+	  		<col class="calories" />
+	  		<col class="Portions" />
+	  		<col class="Carbohydrates in grams" />
+	  		<col class="CalcCarbs" />
+	  		<col class="CalcCals" />
+	
+	  	</colgroup>
+	
+	  	<thead>
+	  		<tr>
+		  		<th scope="col">Date</th>
+		  		<th scope="col">Meal</th>
+		  		<th scope="col">Food Group</th>
+		  		<th scope="col">Calories</th>
+		  		<th scope="col">Portions</th>
+		  		<th scope="col">Carbs in Grams</th>
+		  		<th scope="col">CalcCarbs</th>
+		  		<th scope="col">CalcCals</th>
+	  		</tr>
+	  	</thead>
+	
+	  	<tbody>
+	  		<tr>
+	  			<td>Date:</td>
+	  			<td><select name="mealType">
+	  				<option value="">List of Meals</option>
+	  				<option value="breakfast">Breakfast</option>
+	  				<option value="lunch">Lunch</option>
+	  				<option value="snack">Snack 1</option>
+	  				<option value="dinner">Dinner</option>
+	  				<option value="dessert">Dessert</option>
+	  				<option value="snack">Snack</option>
+	  				
+	  			</td>
+	
+	  			<td><select name="foodGroup">
+	  				<option value="">List of Food Groups</option>
+	  				<option value="carb">Carbohydrate</option>
+	  					<optgroup label="carbsList">
+			  				<option value="1">Bread</option>
+			  				<option value="2">Beans</option>
+			  				<option value="3">Corn</option>
+			  				<option value="4">Pasta</option>
+			  				<option value="5">Potatoes</option>
+			  				<option value="6">Pastry</option>
+			  				<option value="7">Rice</option>
+			  				<option value="8">Yams</option>
+		  				</optgroup>
+	  				<option value="protein">Protein</option>
+	  					<optgroup label="proteinList">
+			  				<option value="1">Beef</option>
+			  				<option value="2">Chicken</option>
+			  				<option value="3">Hot Dogs</option>
+			  				<option value="4">Liver</option>
+			  				<option value="5">Oxtails</option>
+			  				<option value="6">Short Ribs</option>
+			  				<option value="7">Seafood</option>
+			  				<option value="8">Veal</option>
+		  				</optgroup>
+	  				<option value="vegs">Vegetables</option>
+	  					<optgroup label="veggieList">
+			  				<option value="1">Asparagus</option>
+			  				<option value="2">Brussel Sprouts</option>
+			  				<option value="3">Broccoli</option>
+			  				<option value="4">Cabbage</option>
+			  				<option value="5">Cauliflower</option>
+			  				<option value="6">Eggplant</option>
+			  				<option value="7">Greens</option>
+			  				<option value="8">Mushrooms</option>
+			  				<option value="9">Tomatoes</option>
+			  				<option value="10">Turnips</option>
+			  				<option value="11">Zucchini</option>
+		  				</optgroup>
+	
+	  				<option value="fruit">Fruit</option>
+	  					<optgroup label="fruitList">
+			  				<option value="1">Apple</option>
+			  				<option value="2">Banana</option>
+			  				<option value="3">Blueberries</option>
+			  				<option value="4">Cherries</option>
+			  				<option value="5">Fruit Cocktail</option>
+			  				<option value="6">Grapes</option>
+			  				<option value="7">Orange</option>
+			  				<option value="8">Peaches</option>
+			  				<option value="9">Pineapple</option>
+			  				<option value="10">Strawberries</option>
+			  				<option value="11">Watermelon</option>
+		  				</optgroup>
+	  				
+	  			</td>
+	<!-- 
+				<td>
+					<select>
+						<optgroup label="carbsList">
+			  				<option value="1">Bread</option>
+			  				<option value="2">Beans</option>
+			  				<option value="3">Corn</option>
+			  				<option value="4">Pasta</option>
+			  				<option value="5">Potatoes</option>
+			  				<option value="6">Pastry</option>
+			  				<option value="7">Rice</option>
+			  				<option value="8">Yams</option>
+			  				<option value=""></option>
+	  						<option value=""></option>
+		  				</optgroup>
+		  			</select>
+	  			</td>
+	
+	  			<select>
+	  <optgroup label="Options 1">
+	    <option>Option 1.1</option>
+	    <option>Option 1.2</option>
+	  </optgroup>
+	  <optgroup label="Options 2">
+	    <option>Option 2.1</option>
+	    <option>Option 2.2</option>
+	  </optgroup>
+	</select>
+	
+	-->
+	
+	  			<td><input type="text" name=""></td>
+	
+	  			<td><select name="servingSize">
+	  				<option value="">Portion Sizes</option>
+	  				<option value="one">1</option>
+	  				<option value="two">2</option>
+	  				<option value="three">3</option>
+	  			</td>
+	
+	  			<td><input type="text" name=""></td>
+	  		</tr>
+	  	</tbody>
+	
+	  </table>
+	</form>
+	
+</body>
+</html>

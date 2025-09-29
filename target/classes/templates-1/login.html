@@ -1,0 +1,54 @@
+<!DOCTYPE HTML>
+<html xmlns="http://www.w3.org/1999/xhtml"
+		xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>Welcome</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<link rel="shortcut icon" href="#"><!-- I was getting a favicon err -->
+		<link rel="stylesheet" href="login.css">
+		
+	</head>
+	<body>
+		<div align="center">
+			<h1>Login for Admin Page</h1>
+			<div class="container, formInside">
+			<form action="#" name="login" onsubmit="required()" th:action="@{/login}" method="get">
+				<table border="1" cellpadding="10">
+						
+						<tr>
+							<td><label for="text1">Your Name:</label></td>
+							<td><input type="text" name="text1" id="text1">
+							<p class="rq">*Required Field</p></td>
+						</tr>
+						<tr>
+							<td><label for="name">Your User Name:</label></td>
+							<td><input type="text" name="name" id="name"></td>
+						</tr>
+						<tr>	
+							<td><label for="password">Enter Your Password:</label></td>
+							<td><input type="password" id="pass" name="password">
+						</tr>
+						
+				</table>
+				<button type="submit" id="submit">Submit</button>
+				<button type="reset" id="reset">Reset</button>
+			</form>
+			</div> <!-- container -->
+		</div> <!-- parent -->
+		 
+		<!-- this is where the login authentification results will be displayed --> 
+		
+		<div> 
+			<div th:insert="~{fragments :: auPass}"></div>
+			<div class="b"></div>
+		</div>
+		
+		<div> 
+			<div th:insert="~{fragments :: auFail}"></div>
+			<div class="c"></div>
+			<!--  -->
+		</div>
+	<!-- <script="validateInputs.js"></script> -->	
+	</body>
+	
+</html>

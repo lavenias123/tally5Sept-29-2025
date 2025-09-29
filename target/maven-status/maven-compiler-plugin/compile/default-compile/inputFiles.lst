@@ -1,0 +1,11 @@
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/DataSourceConfig.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/ServletInitializer.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/Tally3Application.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/Tally3Controller.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/Tally3Dao.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/ThymeLeafConfig.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/entity/DailyMealOrder.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/entity/UserGoals.java
+/Users/lavenia/springBoot/tally3/src/main/java/com/stewartlavenia/tally3/entity/Users.java
+/Users/lavenia/springBoot/tally3/src/main/java/javax/validation/constraints/NotNull.java
+/Users/lavenia/springBoot/tally3/src/main/java/javax/validation/constraints/Size.java
